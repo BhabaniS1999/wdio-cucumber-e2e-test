@@ -1,3 +1,7 @@
+# Project Specific
+allure-reports
+debug
+
 # Logs
 logs
 *.log
